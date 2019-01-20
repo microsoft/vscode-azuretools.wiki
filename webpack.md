@@ -1,5 +1,6 @@
 Full webpack documentation: [https://webpack.js.org/configuration/]().
-Using webpack helps reduce the install- and startup-time of large extensions because instead of hundreds of files, a single file is produced.
+
+Using webpack helps reduce the install- and startup-time of large extensions because instead of hundreds of files, a small set of files is produced.
 
 # How to fix "dynamic require", "Module not found", "the request of a dependency is an expression" etc. webpack errors:
 
