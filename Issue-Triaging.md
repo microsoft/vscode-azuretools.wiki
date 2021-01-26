@@ -2,7 +2,7 @@ Once an issue has [enough information](https://aka.ms/azcodeissuereporting) for 
 
 ### High priority issues
 
-First, we determine if the issue is "P0" (priority 0). This includes issues that result in data loss, involve a critical security/performance problems, or a UI problem that makes a feature unusable. If the issue is "P0", we assign it directly to the current milestone and get it fixed as soon as possible.
+First, we determine if the issue is "P0" (priority 0). This includes issues that result in data loss, involve critical security/performance problems, or a UI problem that makes a feature unusable. If the issue is "P0", we assign it directly to the current milestone and get it fixed as soon as possible.
 
 ### To be closed
 
