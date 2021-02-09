@@ -65,7 +65,7 @@ Don't feel bad if the developers can't reproduce the issue right away. They will
 
 We use a bot to help us manage issues. This bot currently:
 
-* Automatically closes any issue marked `needs more info` if there has been no response in the past 21 days.
+* Automatically closes any issue marked `needs more info` if there has been no response in the past 14 days.
 * Automatically locks issues 45 days after they are closed.
 
 If you believe the bot got something wrong, please open a new issue and let us know.
